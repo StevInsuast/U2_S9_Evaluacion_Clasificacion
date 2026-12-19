@@ -47,6 +47,7 @@ Para esta práctica se considera la clase maligna como positiva, con el objetivo
 
 Proyecto académico correspondiente a la actividad U2_S9 de la asignatura Aprendizaje Automático.
 
+
 ### Declaración de uso de inteligencia artificial
 
 Se utilizó ChatGPT como herramienta de apoyo para comprender algunos conceptos relacionados con la actividad y mejorar la redacción de ciertos textos. Su uso en el desarrollo del código fue mínimo y se limitó a consultas puntuales. El desarrollo y la revisión del trabajo fueron realizados por el estudiante.
